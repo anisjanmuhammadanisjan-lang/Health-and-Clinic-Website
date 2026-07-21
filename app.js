@@ -11,7 +11,6 @@ document.addEventListener('DOMContentLoaded', () => {
   initFaqAccordion();
   initNewsletter();
 });
-
 /* Mobile Menu & Scroll Effects */
 function initNavigation() {
   const hamburger = document.getElementById('hamburger');
